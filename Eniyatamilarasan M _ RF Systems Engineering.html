@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Eniyatamilarasan M | RF Systems Engineering</title>
+<meta name="claude:search" content="Portfolio of Eniyatamilarasan M, covering RF, antenna, mmWave radar and embedded systems work. Visitors can rotate 3D engineering models and switch between signal demos. Dark, technical engineering style.">
+<meta name="description" content="Portfolio of Eniyatamilarasan M: RF, antenna, mmWave radar and embedded systems projects.">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#060b18;--pane:#0d1528cc;--line:#2a4568;--cyan:#35e0ff;--violet:#8d6bff;--cu:#d99158;--ink:#e6eefb;--mute:#9db0cc}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg) linear-gradient(#35e0ff0b 1px,transparent 1px) 0 0/40px 40px;color:var(--ink);font:16px/1.65 'IBM Plex Sans',system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:'Chakra Petch',system-ui,sans-serif;line-height:1.15}
+h1{font-size:clamp(2.2rem,7vw,4.6rem);overflow-wrap:anywhere}
+h2{font-size:clamp(1.6rem,4vw,2.4rem);margin-bottom:24px}
+h3{font-size:1.15rem;margin-bottom:6px}
+a{color:var(--cyan)}p{color:var(--mute)}
+section{max-width:1100px;margin:auto;padding:80px 20px}
+nav{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;gap:18px;overflow-x:auto;padding:14px 20px;background:#060b18cc;backdrop-filter:blur(10px);white-space:nowrap}
+nav a{color:var(--mute);text-decoration:none}nav a.on{color:var(--cyan);border-bottom:2px solid var(--cu)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px;align-items:center}
+.card{background:var(--pane);border:1px solid var(--line);border-radius:6px;padding:22px;transition:border-color .25s}.card:hover{border-color:var(--cyan)}
+.btn,button{display:inline-block;font:inherit;color:var(--ink);background:none;border:1px solid var(--cyan);border-radius:4px;padding:8px 16px;margin:6px 6px 0 0;cursor:pointer;text-decoration:none}
+.btn.fill,button[aria-pressed=true]{background:var(--cyan);color:var(--bg)}
+canvas{display:block;width:100%;max-width:100%}
+#hero,#model{height:440px;touch-action:pan-y;cursor:grab}#model{height:360px}
+#demo{height:300px}
+.time{border-left:2px solid var(--cu);padding-left:22px}.time div{margin-bottom:26px}
+summary{cursor:pointer;color:var(--cyan);margin-top:10px}
+#load{position:fixed;inset:0;z-index:9;background:var(--bg);display:grid;place-content:center;transition:opacity .5s;pointer-events:none}
+#load i{width:120px;height:120px;border-radius:50%;border:1px solid var(--cyan);background:conic-gradient(#35e0ff88,transparent 30%),repeating-radial-gradient(transparent 0 19px,#35e0ff55 20px);animation:spin 1.1s linear infinite}
+#load.done{opacity:0}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#load{display:none}}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}nav{padding-top:calc(14px + env(safe-area-inset-top,0px))}
+</style>
+</head>
+<body>
+<div id="load" aria-hidden="true"><i></i></div>
+<nav aria-label="Main"></nav>
+<main>
+<section id="home" class="two">
+<div><h1>Eniyatamilarasan M</h1><h3 style="color:var(--cu);margin-top:14px">RF Systems Engineering</h3>
+<p>M.E. Communication Engineering student working on antenna design, mmWave radar and embedded systems. Seeking an internship in high-speed digital design, wireless communication and advanced measurement systems.</p>
+<a class="btn fill" href="#projects">View projects</a></div>
+<canvas id="hero" aria-label="Rotating helical antenna, patch antenna and circuit board. Drag to rotate."></canvas>
+</section>
+
+<section id="about"><h2>About</h2><div class="two">
+<p>I aim to build a career as an RF Systems Engineer, extending into high-speed digital design, signal integrity and measurement systems. My project work covers antenna design and simulation, supported by coursework in RF chains, S-parameters, impedance matching, digital modulation, channel modeling, MIMO and link budgets.</p>
+<div class="card"><h3>Areas of interest</h3><p>6G, Massive MIMO, NTN, 5G/5.5G, silicon photonics, co-packaged optics, chiplets, eye diagrams, jitter decomposition, equalization and high-frequency probing.</p></div></div></section>
+
+<section id="projects"><h2>Projects</h2>
+<article class="card"><h3>mmWave radar detection and classification</h3><p>2026 to present, in progress. FMCW pipeline on the TI AWR2944: range and Doppler FFT, CFAR detection and point clouds.</p><p>AWR2944, CFAR, DBSCAN</p>
+<details><summary>View details</summary><p>Phase I (in progress): point cloud visualization, DBSCAN clustering and rule-based classification of objects such as cars, trucks and pedestrians. Phase II (planned): ML classification for real-time operation.</p></details></article>
+<div class="two" style="margin-top:20px;align-items:stretch">
+<article class="card"><h3>X-band microstrip patch antenna</h3><p>2026. Rectangular patch designed for 10 GHz in CST Studio Suite (εr = 4.3, h = 1.6 mm).</p>
+<details><summary>View details</summary><p>Dimensions and feed position from the transmission line model. Simulated gain 6.75 dBi with a directional pattern; S11 resonance near -11 dB around 10.36 GHz.</p></details></article>
+<article class="card"><h3>RFID-controlled autonomous robot</h3><p>2025, SAT Technology internship. Path detection and obstacle avoidance with IR sensors on Arduino and ESP32.</p>
+<details><summary>View details</summary><p>Used I2C, SPI, UART, GPIO and PWM; firmware developed and debugged in Keil uVision.</p></details></article></div></section>
+
+<section id="skills"><h2>Skills</h2><div id="tabs"></div><div class="card" id="skill" aria-live="polite" style="margin-top:14px"></div></section>
+
+<section id="lab"><h2>3D lab</h2><p>Drag to rotate, scroll or pinch to zoom. These are simplified teaching models, not my design files.</p><div id="models"></div>
+<canvas id="model"></canvas><p id="info" aria-live="polite"></p></section>
+
+<section id="signals"><h2>Signal demos</h2><p>Illustrative animations, not measured data.</p><div id="demos"></div><canvas id="demo"></canvas><p id="note"></p></section>
+
+<section id="experience"><h2>Experience</h2><div class="time"><div><h3>Embedded Systems Intern, SAT Technology, Chennai</h3><p>2025. Embedded control, communication protocols and firmware.</p></div><div><h3>Java Full Stack Development internship</h3><p>Terv Pro, Chennai.</p></div></div></section>
+
+<section id="education"><h2>Education</h2><div class="time">
+<div><h3>M.E. Communication Engineering</h3><p>Paavai Engineering College, Tamil Nadu, 2025 to 2027. RF and microwave circuit design, digital communication, antenna theory, signal processing.</p></div>
+<div><h3>B.E. Electronics and Communication Engineering</h3><p>Muthayammal Engineering College, 2021 to 2025. CGPA 7.5.</p></div></div></section>
+
+<section id="publications"><h2>Publications and achievements</h2>
+<article class="card"><h3>Enhanced Plant Disease Detection System with Multi-Model DL and Conditional GAN-based Augmentation</h3><p>IJAREEIE, Vol. 14, Issue 3, March 2025. Impact factor 8.807.</p></article>
+<div class="two" style="margin-top:20px;align-items:start">
+<div><h3>Workshops and talks, October 2026</h3><p>AI-Enabled Next-Generation UAV Communications, IIT (ISM) Dhanbad with TiHAN IIT Hyderabad.<br><br>Ethical AI in Microwave and Antenna Engineering, IEEE Hyderabad Section.<br><br>On-Chip Antenna Design, IEEE AP-S talk at JIIT Noida.</p></div>
+<div><h3>Certifications</h3><p>NPTEL Fundamentals of AI<br>NPTEL Internet of Things (Elite)<br>IBM AI Fundamentals<br>Google Cloud Generative AI Fundamentals<br>Microsoft Learn AI Fundamentals (AI-900)<br>AWS Academy Cloud Foundations</p></div></div></section>
+
+<section id="contact"><h2>Contact</h2><p>Open to internships in RF, wireless and measurement systems.</p>
+<a class="btn fill" href="mailto:eniyatamilarasan@gmail.com">Email me</a><a class="btn" href="https://linkedin.com/in/eniyatamilarasan-m-7a15a3261">LinkedIn</a><a class="btn" href="https://github.com/ETA-techhub">GitHub</a></section>
+</main>
+<footer style="text-align:center;padding:30px"><p>© 2026 Eniyatamilarasan M · <a href="#home">Back to top</a></p></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const $=s=>document.querySelector(s), still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+setTimeout(()=>$('#load').classList.add('done'),900);
+
+const ids=['home','about','projects','skills','lab','signals','experience','education','publications','contact'];
+$('nav').innerHTML=ids.map(i=>`<a href="#${i}">${i=='lab'?'3D lab':i[0].toUpperCase()+i.slice(1)}</a>`).join('');
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.hash=='#'+e.target.id))}),{rootMargin:'-45% 0px -50%'});
+ids.forEach(i=>spy.observe($('#'+i)));
+
+function tabs(box,names,pick){names.forEach((n,i)=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>{[...box.children].forEach(c=>c.setAttribute('aria-pressed',c==b));pick(i)};box.append(b)});box.firstChild.click()}
+
+const skills={'RF and communication':'RF chain analysis, noise figure and sensitivity estimation, S-parameters, impedance matching, link budgets, antenna theory, digital modulation, channel modeling, MIMO/diversity',
+'Embedded':'ESP32, Arduino, Edge Impulse, Grove Vision AI, SenseCraft AI, real-time IO control, hardware-software integration',
+'Languages and tools':'C, C++, Embedded C, Python, MATLAB, Git, Linux, LTSpice, Cadence Virtuoso, CST Studio Suite, ADS, ANSYS HFSS',
+'AI/ML':'TensorFlow, PyTorch, Keras, OpenCV, conditional GAN'};
+tabs($('#tabs'),Object.keys(skills),i=>$('#skill').textContent=Object.values(skills)[i]);
+
+// Signal demos
+const c=$('#demo'),g=c.getContext('2d');let demo=0,t=0;
+const notes=['A travelling wave links transmitter and receiver; its amplitude falls with distance.','A simple directional pattern: one main lobe plus small side lobes.','The sweep reveals targets by bearing and range.','Range-Doppler map: horizontal is velocity, vertical is range. Bright cells are moving targets.','Digital pulses travel along a PCB trace from driver to load.'];
+tabs($('#demos'),['RF link','Radiation','Radar','Range-Doppler','PCB signal'],i=>{demo=i;$('#note').textContent=notes[i]});
+function draw(){const w=c.width=c.clientWidth,h=c.height=c.clientHeight,x=w/2,y=h/2,R=Math.min(x,y)-10;g.strokeStyle=g.fillStyle='#35e0ff';g.lineWidth=2;g.beginPath();
+if(demo==0){for(let i=30;i<w-30;i++){const v=y+Math.sin(i/14-t*5)*60/(1+i/250);i==30?g.moveTo(i,v):g.lineTo(i,v)}g.stroke();g.fillStyle='#d99158';g.fillRect(6,y-40,14,80);g.fillRect(w-20,y-40,14,80)}
+else if(demo==1){for(let a=0;a<=6.3;a+=.02){const r=R*(Math.pow(Math.max(0,Math.cos(a)),4)*.9+Math.abs(Math.sin(3*a))*.1);g.lineTo(x-R/3+r*Math.cos(a)*1.2,y+r*Math.sin(a))}g.stroke()}
+else if(demo==2){for(let k=1;k<4;k++){g.moveTo(x+R*k/3,y);g.arc(x,y,R*k/3,0,7)}const a=t*1.5%6.283;g.moveTo(x,y);g.lineTo(x+R*Math.cos(a),y+R*Math.sin(a));g.stroke();[[.8,.5],[2.6,.75],[4.4,.35]].forEach(([b,r])=>{g.globalAlpha=Math.max(.1,1-((a-b+6.283)%6.283)/4);g.beginPath();g.arc(x+R*r*Math.cos(b),y+R*r*Math.sin(b),6,0,7);g.fill()});g.globalAlpha=1}
+else if(demo==3){const s=w/32,q=h/18;for(let i=0;i<32;i++)for(let j=0;j<18;j++){let v=.06+.04*Math.sin(i*7+j*13+t*3);[[9,5,1],[23,11,-1],[17,14,0]].forEach(([a,b,d])=>v+=Math.exp(-((i-a-d*Math.sin(t/2)*3)**2+(j-b+d*Math.sin(t/2)*3)**2)/3));g.fillStyle=`hsl(${260-v*200},90%,${8+Math.min(v,1)*55}%)`;g.fillRect(i*s,j*q,s,q)}}
+else{g.strokeStyle='#d99158';g.lineWidth=8;g.moveTo(10,y+50);g.lineTo(w-10,y+50);g.stroke();g.beginPath();g.strokeStyle='#35e0ff';g.lineWidth=2;for(let i=10;i<w-10;i++){const p=(i-t*90)/40;g.lineTo(i,y-30-35*Math.tanh(5*Math.sin(p)))}g.stroke()}}
+
+// 3D
+let scenes=[];
+if(window.THREE)try{
+const T=THREE,mat=col=>new T.MeshStandardMaterial({color:col,metalness:.7,roughness:.3}),CU=0xd99158,AG=0xc8d2de,PCB=0x11604a,DK=0x161c2a,CY=0x35e0ff;
+const add=(p,geo,col,x=0,y=0,z=0)=>{const m=new T.Mesh(geo,mat(col));m.position.set(x,y,z);p.add(m);return m};
+const box=(p,w,h,d,col,x,y,z)=>add(p,new T.BoxGeometry(w,h,d),col,x,y,z), cyl=(p,a,b,h,col,x,y,z)=>add(p,new T.CylinderGeometry(a,b,h,32),col,x,y,z);
+function helix(p){const pts=[];for(let i=0;i<=300;i++){const a=i/300*Math.PI*12;pts.push(new T.Vector3(Math.cos(a)*.7,i/300*2.8-1.2,Math.sin(a)*.7))}add(p,new T.TubeGeometry(new T.CatmullRomCurve3(pts),400,.06,8),CU);cyl(p,1.4,1.4,.1,AG,0,-1.3,0)}
+function patch(p){box(p,2.4,.15,2.4,PCB);box(p,1.3,.05,1,CU,0,.1,0);box(p,.18,.05,.75,CU,0,.1,.85)}
+function pcb(p){box(p,3,.12,2.2,PCB);box(p,.7,.2,.7,DK,0,.15,0);for(let i=0;i<8;i++){box(p,.04,.02,.7,CU,-1.2+i*.34,.08,.7);box(p,.18,.14,.12,i%2?AG:DK,-1.2+i*.34,.13,-.75)}}
+function chip(p,s=1){box(p,1.6*s,.3,1.6*s,DK);box(p,.6*s,.05,.6*s,AG,0,.18,0);for(let i=-3;i<=3;i++)for(const k of[-.95,.95]){box(p,.3*s,.06,.1*s,AG,k*s,-.1,i*.2*s);box(p,.1*s,.06,.3*s,AG,i*.2*s,-.1,k*s)}}
+const lib=[
+['Helical','In axial mode (circumference near one wavelength) it gives circular polarisation along its axis.',helix],
+['Patch','A half-wave resonant metal patch over a ground plane. Low profile; radiates broadside.',patch],
+['Yagi-Uda','A driven element with a longer reflector and shorter directors to build an end-fire beam.',p=>{box(p,3,.08,.08,AG);[1.9,1.6,1.35,1.25,1.15].forEach((l,i)=>box(p,.07,.07,l,i==1?CU:AG,-1.4+i*.7,0,0))}],
+['Horn','A flared waveguide that matches the guide to free space for wideband, predictable gain.',p=>{const h=add(p,new T.CylinderGeometry(1.4,.4,1.8,4,1,true),AG,.3);h.rotation.z=-Math.PI/2;h.material.side=2;box(p,.9,.55,.55,CU,-1)}],
+['Parabolic','The dish reflects waves from a feed at its focus into a narrow, high-gain beam.',p=>{const q=[];for(let i=0;i<=20;i++){const r=i/12;q.push(new T.Vector2(r,r*r*.35-.6))}add(p,new T.LatheGeometry(q,48),AG).material.side=2;cyl(p,.03,.03,1.3,CU,0,0,0);cyl(p,.18,.1,.25,CU,0,.7,0)}],
+['PCB','Copper traces on a dielectric; at high speed they behave as transmission lines.',pcb],
+['Semiconductor chip','A silicon die in a package, connected to the board through its leads.',p=>chip(p)],
+['Microcontroller board','Processor, pin headers and USB for sensing and control.',p=>{box(p,3,.12,1.6,0x1b4b7a);chip(p,.45);p.children.slice(1).forEach(m=>m.position.y+=.2);box(p,.5,.3,.6,AG,-1.35,.2,0);for(const z of[-.65,.65])box(p,2.4,.3,.12,DK,0,.2,z)}],
+['RF transmitter and receiver','The transmitter modulates a carrier; the receiver filters, amplifies and demodulates it.',p=>{for(const x of[-1.1,1.1]){box(p,.9,.4,1,DK,x,-.6,0);cyl(p,.04,.04,1.4,CU,x,.3,0)}for(let i=1;i<4;i++)add(p,new T.TorusGeometry(i*.22,.02,8,40),CY,-1.1,1,0)}],
+['mmWave radar','FMCW chirps measure range and velocity; several antennas estimate angle. Generic sensor, not a TI board replica.',p=>{box(p,2.4,2,.12,PCB);box(p,.6,.6,.2,DK,0,-.4,.1);for(let i=0;i<7;i++)for(let j=0;j<3;j++)box(p,.14,.14,.04,CU,-.9+i*.3,.2+j*.25,.09)}]];
+
+function view(canvas,z){const r=new T.WebGLRenderer({canvas,antialias:true,alpha:true});r.setPixelRatio(Math.min(devicePixelRatio,1.5));
+const s=new T.Scene(),cam=new T.PerspectiveCamera(45,1,.1,50),root=new T.Group();s.add(root,new T.HemisphereLight(0xffffff,0x202050,1));
+const l=new T.PointLight(0x8d6bff,2);l.position.set(3,2,3);s.add(l);cam.position.set(0,1.6,z);cam.lookAt(0,0,0);
+const v={r,s,cam,root,l,canvas,z,see:true};const ps=new Map;let gap=0;
+canvas.onpointerdown=e=>{ps.set(e.pointerId,e);canvas.setPointerCapture(e.pointerId)};
+canvas.onpointerup=canvas.onpointercancel=e=>{ps.delete(e.pointerId);gap=0};
+canvas.onpointermove=e=>{const o=ps.get(e.pointerId);if(!o){l.position.x=(e.offsetX/canvas.clientWidth-.5)*8;return}ps.set(e.pointerId,e);
+if(ps.size>1){const[a,b]=[...ps.values()],d=Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY);if(gap)zoom(gap/d);gap=d}else{root.rotation.y+=(e.clientX-o.clientX)*.01;root.rotation.x+=(e.clientY-o.clientY)*.01}};
+const zoom=f=>{cam.position.setLength(Math.min(14,Math.max(3,cam.position.length()*f)))};v.zoom=zoom;
+new IntersectionObserver(e=>v.see=e[0].isIntersecting).observe(canvas);scenes.push(v);return v}
+
+const hero=view($('#hero'),7);helix(hero.root);
+const a=new T.Group();patch(a);a.scale.setScalar(.5);a.position.set(1.9,.8,0);const b=new T.Group();pcb(b);b.scale.setScalar(.55);b.position.set(-1.7,-1,0);hero.root.add(a,b);
+const rings=[0,1,2].map(()=>add(hero.root,new T.TorusGeometry(1,.012,6,60),CY));rings.forEach(m=>{m.rotation.x=Math.PI/2;m.material.transparent=true});
+const dots=new T.BufferGeometry;dots.setAttribute('position',new T.Float32BufferAttribute(Array.from({length:600},()=>(Math.random()-.5)*9),3));hero.root.add(new T.Points(dots,new T.PointsMaterial({color:0x8d6bff,size:.03})));
+hero.tick=()=>{if(!still)hero.root.rotation.y+=.004;rings.forEach((m,i)=>{const k=(t*.3+i/3)%1;m.position.y=1.5+k*1.2;m.scale.setScalar(.3+k*1.5);m.material.opacity=1-k})};
+
+const lab=view($('#model'),6);
+$('#model').addEventListener('wheel',e=>{e.preventDefault();lab.zoom(e.deltaY>0?1.1:.9)},{passive:false});
+tabs($('#models'),lib.map(m=>m[0]),i=>{lab.root.clear();lib[i][2](lab.root);$('#info').textContent=lib[i][1]});
+}catch(e){$('#info').textContent='3D view is not available on this device.'}
+
+let last=0;
+(function loop(ms){const dt=Math.min((ms-last)/1000||0,.05);last=ms;if(!still)t+=dt;
+scenes.forEach(v=>{if(!v.see)return;const w=v.canvas.clientWidth,h=v.canvas.clientHeight;v.r.setSize(w,h,false);v.cam.aspect=w/h;v.cam.zoom=Math.min(1,w/h);v.cam.updateProjectionMatrix();v.tick&&v.tick();v.r.render(v.s,v.cam)});
+draw();requestAnimationFrame(loop)})(0);
+</script>
+</body>
+</html>
